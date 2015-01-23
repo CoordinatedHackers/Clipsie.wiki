@@ -1,10 +1,8 @@
-# Protocol
-
-## Requirements
+# Requirements
 
 Clipsie’s wire protocol should be simple, compact, and self contained (e.g. you should never have to read some data, decode a JSON object, and look at one of its properties to know how much more data to read off the socket).
 
-## Versioning
+# Versioning
 
 First, the peers agree on a protocol version. The client who initiates the connection must start by sending one byte representing the highest protocol version it supports. The first version is `0`. The peer must respond with the version to be used for the session, which must be equal to or less than the version number it received.
 
